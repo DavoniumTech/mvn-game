@@ -1,0 +1,19 @@
+{
+  "name": "MVN",
+  "short_name": "MVN",
+  "description": "Think. Create. Win.",
+  "start_url": "/mvn-game/",
+  "scope": "/mvn-game/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070b37",
+  "theme_color": "#070b37",
+  "icons": [
+    {
+      "src": "/mvn-game/assets/mvn-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
