@@ -1,5 +1,5 @@
 import {useEffect,useState} from 'react';
-import {ArrowRight,Brain,CalendarDays,Check,ChevronRight,Clock3,Crown,Flame,Gift,Home,Lightbulb,Medal,Plus,Share2,Sparkles,Star,Trophy,Users,X,Zap} from 'lucide-react';
+import {ArrowRight,Brain,CalendarDays,Check,ChevronRight,Clock3,Crown,Flame,Gift,Home,Lightbulb,Medal,Plus,Share2,Sparkles,Star,Trophy,Users,X} from 'lucide-react';
 type Screen='home'|'play'|'result'|'leaderboard'|'rewards'|'create';
 const qs=[{q:'Invent a hilarious slogan for a product from the future.',a:[['teleporter',35],['robot',20],['flying car',15],['smartphone',10],['time machine',50]]},{q:'Name something you would take to a secret moon party.',a:[['moon cheese',50],['spacesuit',15],['telescope',20],['alien',35],['music',10]]},{q:'What could a robot do to make Monday better?',a:[['cancel monday',50],['bring coffee',20],['do my work',35],['dance',15],['breakfast',10]]},{q:'Where might you discover a hidden world?',a:[['inside a book',50],['under the ocean',35],['cave',15],['forest',10],['attic',20]]},{q:'Invent a new flavour of ice cream.',a:[['galaxy',50],['jollof',35],['rainbow',20],['chocolate',10],['popcorn',15]]}];
 const nav=[['home','Home',Home],['leaderboard','Champions',Trophy],['create','Create',Plus],['rewards','Rewards',Gift]] as const;
